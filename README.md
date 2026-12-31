@@ -1,8 +1,6 @@
 # docs.ryankelly.dev // Parquet Documentation Portal
 
-> Dedicated multi-project documentation hub, architectural call graphs, and interactive generated API reference catalogs for **Apache Parquet** across the **.NET** and **JavaScript / TypeScript** ecosystems.
-
-Powered by **Next.js (App Router)**, **`@rtkelly13/design-system`**, and automated data extraction pipelines.
+Dedicated multi-project documentation hub, architectural call graphs, and interactive generated API reference catalogs for **Apache Parquet** across the **.NET** and **JavaScript / TypeScript** ecosystems, powered by Next.js (App Router) and automated data extraction pipelines.
 
 ---
 
